@@ -1,0 +1,6 @@
+path: C:/Users/Nikitha Reddy/OneDrive/Desktop/ai-object-detection-platform/storage/yolo-datasets/cmq7vx7zd000hkzcc9jw8brli/dataset-v1
+train: images
+val: images
+
+names:
+  0: Water Bottle
